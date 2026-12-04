@@ -1,8 +1,8 @@
-# 🧵 Threads Backup V3
+# 🧵 Threads Backup - Personal Media Backup Tool
 
 > **Back up your Threads profile. Preserve your posts, images, and videos.**
 
-Threads Backup V3 is a browser-based JavaScript utility designed to back up your own Threads profile. It automatically scans your profile feed, discovers accessible posts and media, and downloads images and videos into organized folders on your computer.
+Threads Backup is a browser-based JavaScript utility designed to back up your own Threads profile. It automatically scans your profile feed, discovers accessible posts and media, and downloads images and videos into organized folders on your computer.
 
 The tool uses browser-based resource detection, automatic feed scrolling, duplicate-file detection, CSV export, and detailed backup reports to make profile backup easier.
 
