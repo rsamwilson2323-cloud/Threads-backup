@@ -2,7 +2,7 @@
   "use strict";
 
   // ==========================================
-  // THREADS BACKUP V3
+  // THREADS BACKUP 
   // Images + Videos (network-captured)
   // ==========================================
 
